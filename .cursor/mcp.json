@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "weather-travel": {
+      "command": "python",
+      "args": ["mcp_servers/weather_server.py"],
+      "cwd": "${workspaceFolder}"
+    },
+    "document-assistant": {
+      "command": "python",
+      "args": ["mcp_servers/document_server.py"],
+      "cwd": "${workspaceFolder}"
+    },
+    "course-assistant": {
+      "command": "python",
+      "args": ["mcp_servers/course_server.py"],
+      "cwd": "${workspaceFolder}"
+    }
+  }
+}
